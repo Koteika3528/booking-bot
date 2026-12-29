@@ -2,7 +2,7 @@
 name = "booking-bot"
 version = "1.0.0"
 description = "Telegram bot that books clients of a small business (demo project)"
-authors = [{ name = "Kotik" }]
+authors = [{ name = "koteika3528" }]
 readme = "README.md"
 requires-python = ">=3.12"
 
