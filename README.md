@@ -81,4 +81,4 @@ Without Docker, run `python -m bot`; it reads `.env`.
 - **Access.** The admin check sits on the whole admin router. The bot ignores groups, where everyone would see the phones.
 - **Restart.** An unfinished answer (a name, a price) is kept in memory and has to be started again. Bookings and settings stay.
 
-Author: Kotik, Telegram [@kotik3528](https://t.me/kotik3528)
+Author: koteika3528, Telegram [@kotik3528](https://t.me/kotik3528). License: [MIT](LICENSE).
